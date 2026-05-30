@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <circle cx="200" cy="120" r="50" fill="#cbd5e1"/>
+  <!-- ears -->
+  <ellipse cx="170" cy="82" rx="18" ry="24" fill="#94a3b8" transform="rotate(-20 170 82)"/>
+  <ellipse cx="230" cy="82" rx="18" ry="24" fill="#94a3b8" transform="rotate(20 230 82)"/>
+  <!-- face -->
+  <circle cx="185" cy="112" r="7" fill="#64748b"/>
+  <circle cx="215" cy="112" r="7" fill="#64748b"/>
+  <ellipse cx="200" cy="128" rx="12" ry="8" fill="#94a3b8"/>
+  <!-- paw prints -->
+  <circle cx="140" cy="220" r="14" fill="#e2e8f0"/>
+  <circle cx="133" cy="205" r="7" fill="#e2e8f0"/>
+  <circle cx="148" cy="203" r="7" fill="#e2e8f0"/>
+  <circle cx="260" cy="220" r="14" fill="#e2e8f0"/>
+  <circle cx="253" cy="205" r="7" fill="#e2e8f0"/>
+  <circle cx="268" cy="203" r="7" fill="#e2e8f0"/>
+  <!-- text -->
+  <text x="200" y="272" text-anchor="middle" font-family="Nunito,sans-serif" font-size="15" fill="#94a3b8" font-weight="700">No Photo Yet</text>
+</svg>
